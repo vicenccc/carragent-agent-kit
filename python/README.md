@@ -7,7 +7,7 @@ The API needs no account and no key. This package reads it. It does not sign any
 ## Install
 
 ```sh
-pip install carragent
+pip install "git+https://github.com/vicenccc/carragent-agent-kit#subdirectory=python"
 ```
 
 ## Use

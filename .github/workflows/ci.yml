@@ -19,7 +19,9 @@ permissions:
 
 jobs:
   test:
-    runs-on: ubuntu-latest
+    # Not ubuntu-latest: since it became 26.04 the runner has no Python 3.9, the oldest the package supports and tests here.
+    # Move to the next image the day python/pyproject.toml's requires-python leaves 3.9 behind.
+    runs-on: ubuntu-24.04
     strategy:
       matrix:
         # The oldest Python the package supports, and one with tomllib, which the package metadata tests need (3.11+).

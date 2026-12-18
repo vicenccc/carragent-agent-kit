@@ -12,7 +12,7 @@ Carragent's public API is read-only. It needs no account and no key. Nothing in 
 | [`mcp.json`](mcp.json) | Both MCP servers, ready to add to a client |
 | [`plugin.json`](plugin.json) | This repository as an [Agent Plugin](https://agent-plugins.org): the skills and the MCP servers together |
 | [`AGENTS.md`](AGENTS.md) | Instructions for coding agents that use Carragent or work in this repository |
-| [`python/`](python) | The Python client: `pip install carragent` |
+| [`python/`](python) | The Python client: `pip install "git+https://github.com/vicenccc/carragent-agent-kit#subdirectory=python"` |
 | this directory | The Go client: `go get carragent.com/go` |
 
 In a terminal, the [`carragent` npm package](https://www.npmjs.com/package/carragent) does the same reads: `npx carragent search "late invoices"`. It has its own releases.
@@ -46,7 +46,7 @@ Or copy a folder from `skills/` to wherever your agent reads skills. The site se
 ## Python
 
 ```sh
-pip install carragent
+pip install "git+https://github.com/vicenccc/carragent-agent-kit#subdirectory=python"
 ```
 
 ```python
@@ -122,4 +122,4 @@ Both suites run against local fake servers: no network, no key. Set `CARRAGENT_L
 - Authentication: <https://carragent.com/auth.md>
 - Summary for models: <https://carragent.com/llms.txt>
 
-Contact: admin@carragent.com. MIT licensed.
+Contact: admin@carragent.com. MIT licensed: copyright (c) 2026 EX7 Capital Corp., which operates as Carragent. The licence covers the code in this repository. "Carragent" and its logo are trademarks of EX7 Capital Corp. and are not licensed with it.
